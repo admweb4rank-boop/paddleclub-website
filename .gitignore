@@ -1,0 +1,42 @@
+# WordPress core (não incluído no repositório)
+/wp-admin/
+/wp-includes/
+*.php
+!wp-content/
+
+# Configurações sensíveis
+wp-config.php
+wp-config-local.php
+wp-config-docker.php
+.env
+
+# Banco de dados
+*.sql
+*.sql.gz
+/db-data/
+
+# Uploads grandes
+wp-content/uploads/
+!wp-content/uploads/.gitkeep
+
+# Logs
+*.log
+/logs/
+
+# Cache
+/wp-content/cache/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
+# Backups
+*.backup
+*.bak
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
